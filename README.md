@@ -1,4 +1,4 @@
-# CodeAlpha Secure Code Review
+# CodeAlpha Secure Code Review.
 
 A security audit of a deliberately vulnerable Flask application. The app contains **9 intentional flaws**, including SQL injection, command injection and path traversal. Each finding is rated with **OWASP** and **CWE** references, and a fixed version of the app is included for comparison.
 
